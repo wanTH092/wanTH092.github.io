@@ -122,10 +122,9 @@
 
         <!-- Featured project -->
         <article class="featured">
-          <div class="shot placeholder" role="img" aria-label="Screenshot of the Gaming Gear Store (to be added)">
-            <!-- TODO: replace this div with <img src="assets/projects/gaming-gear.png" alt="..."> -->
-            <span>Gaming Gear Store</span><small>Screenshot coming soon</small>
-          </div>
+          <a class="shot shot-link" href="https://ecom-web-kohl-mu.vercel.app" target="_blank" rel="noopener">
+            <img src="assets/projects/gaming-gear.jpg" width="1200" height="500" loading="lazy" alt="Home page of the Gaming Gear Store live demo, with a Thai-language hero banner and a Shop Now button">
+          </a>
           <div class="featured-body">
             <p class="tag-featured">Featured project · 2025–2026</p>
             <h3>E-Commerce: Gaming Gear Store</h3>
@@ -134,56 +133,77 @@
               <div><dt>What it is</dt><dd>An online store for gaming gear with product search, coupons, and delivery.</dd></div>
               <div><dt>My role</dt><dd>Designed the relational database schema with PostgreSQL and Prisma ORM, built the RESTful APIs, and built the responsive front end.</dd></div>
               <div><dt>Key work</dt><dd>APIs for search filtering, coupon validation, and delivery; client-side state management in the UI.</dd></div>
+              <div><dt>Built with</dt><dd>React + Vite front end (Tailwind, Zustand) and an Express API with Prisma migrations, JWT authentication, Stripe payments, and Cloudinary image uploads.</dd></div>
             </dl>
-            <ul class="tags"><li>PostgreSQL</li><li>Prisma ORM</li><li>REST API</li><li>React</li></ul>
-            <!-- TODO: add a demo or repository link here when available -->
+            <ul class="tags"><li>PostgreSQL</li><li>Prisma ORM</li><li>Express</li><li>React</li><li>Stripe</li></ul>
+            <div class="links">
+              <a class="link-btn primary" href="https://ecom-web-kohl-mu.vercel.app" target="_blank" rel="noopener">Live demo ↗</a>
+              <a class="link-btn" href="https://github.com/wanTH092/ecom-web" target="_blank" rel="noopener">Front-end code</a>
+              <a class="link-btn" href="https://github.com/wanTH092/ecom-api" target="_blank" rel="noopener">API code</a>
+            </div>
           </div>
         </article>
 
         <div class="project-grid">
           <article class="project">
-            <div class="shot placeholder small" role="img" aria-label="Screenshot of the Solar Q&amp;A Chatbot (to be added)"><span>Solar Q&amp;A Chatbot</span><small>Screenshot coming soon</small></div>
+            <div class="codecard" aria-label="Solar Chat architecture">
+              <p class="codecard-title">solar-chat · architecture</p>
+              <pre><code><span class="c">// question in, grounded answer out</span>
+React + Vite  →  FastAPI
+FastAPI       →  FAISS (solar PDF chunks)
+retrieved ctx →  Groq LLM <span class="c">| or local Ollama</span></code></pre>
+            </div>
             <div class="project-body">
               <p class="meta">2026 – Present · AI Application &amp; Frontend Engineer</p>
               <h3>Solar Q&amp;A Chatbot (RAG)</h3>
-              <p>A chatbot that answers questions using a retrieval-augmented generation pipeline with Groq LLM APIs.</p>
+              <p>A chatbot that answers solar-energy questions from real documents using retrieval-augmented generation, with Groq LLM APIs or a local Ollama model.</p>
               <ul class="points">
                 <li>Preprocessed structured and unstructured datasets for context retrieval.</li>
                 <li>Wrote prompt templates to improve answer accuracy and reduce hallucinations.</li>
               </ul>
-              <ul class="tags"><li>RAG</li><li>Groq API</li><li>Python</li><li>Prompt Engineering</li></ul>
+              <ul class="tags"><li>RAG</li><li>FastAPI</li><li>FAISS</li><li>LangChain</li><li>Groq API</li><li>React</li></ul>
+              <div class="links"><a class="link-btn" href="https://github.com/wanTH092/solar-chat" target="_blank" rel="noopener">View code on GitHub</a></div>
             </div>
           </article>
 
           <article class="project">
-            <div class="shot placeholder small" role="img" aria-label="Screenshot of the Anime Recommendation Bot (to be added)"><span>Anime Recommendation Bot</span><small>Screenshot coming soon</small></div>
+            <div class="codecard" aria-label="Example bot commands">
+              <p class="codecard-title">discord · bot commands</p>
+              <pre><code>!anime ต่างโลก          <span class="c"># best matches</span>
+!anime random โรแมนติก  <span class="c"># random pick</span>
+!anime help             <span class="c"># usage</span></code></pre>
+            </div>
             <div class="project-body">
               <p class="meta">2026 – Present · Backend &amp; AI Engineer</p>
               <h3>Anime Recommendation Bot</h3>
-              <p>A Discord bot that recommends anime using the MyAnimeList API v2.</p>
+              <p>A Discord bot that recommends anime in Thai from natural-language requests (genre, theme, episode count, score), using the MyAnimeList API v2.</p>
               <ul class="points">
                 <li>Built with Python (discord.py) and FastAPI, using asynchronous API calls.</li>
+                <li>Retries automatically when MyAnimeList rate-limits or responds slowly.</li>
                 <li>Deployed on Railway for 24/7 uptime.</li>
               </ul>
               <ul class="tags"><li>Python</li><li>discord.py</li><li>FastAPI</li><li>Railway</li></ul>
+              <div class="links"><a class="link-btn" href="https://github.com/wanTH092/ai-anime-discord-bot" target="_blank" rel="noopener">View code on GitHub</a></div>
             </div>
           </article>
 
           <article class="project">
-            <div class="shot placeholder small" role="img" aria-label="Screenshot of Distorted Realms (to be added)"><span>Distorted Realms</span><small>Screenshot coming soon</small></div>
+            <a class="shot shot-link" href="https://www.roblox.com/games/131028429755752/Contract-Distorted-Realms" target="_blank" rel="noopener"><img src="assets/projects/cdr.jpg" width="768" height="432" loading="lazy" alt="Thumbnail of the Roblox game Contract: Distorted Realms"></a>
             <div class="project-body">
               <p class="meta">Contract · 2026 – Present · Lead Game Engineer &amp; System Architect</p>
-              <h3>Distorted Realms (Roblox)</h3>
+              <h3>Contract: Distorted Realms (Roblox)</h3>
               <ul class="points">
                 <li>Architected end-to-end game systems and multiplayer logic in Luau.</li>
                 <li>Implemented client–server data synchronization and state management.</li>
               </ul>
+              <p class="stat">15,000+ visits on Roblox (Nov 2026, in alpha)</p>
               <ul class="tags"><li>Luau</li><li>Roblox Studio</li><li>Multiplayer</li></ul>
+              <div class="links"><a class="link-btn" href="https://www.roblox.com/games/131028429755752/Contract-Distorted-Realms" target="_blank" rel="noopener">Play on Roblox ↗</a></div>
             </div>
           </article>
 
           <article class="project">
-            <div class="shot placeholder small" role="img" aria-label="Screenshot of Star Glitcher Revitalized (to be added)"><span>Star Glitcher Revitalized</span><small>Screenshot coming soon</small></div>
+            <a class="shot shot-link" href="https://www.roblox.com/games/11380216916/Star-Glitcher-Revitalized" target="_blank" rel="noopener"><img src="assets/projects/sgr.jpg" width="768" height="432" loading="lazy" alt="Thumbnail of the Roblox game Star Glitcher ~ Revitalized"></a>
             <div class="project-body">
               <p class="meta">2023 – Present · Gameplay Systems Engineer</p>
               <h3>Star Glitcher Revitalized (Roblox)</h3>
@@ -192,7 +212,9 @@
                 <li>Built cross-platform controls for mobile and console.</li>
                 <li>Optimized real-time asset performance to keep frame rates high.</li>
               </ul>
+              <p class="stat">15 million+ visits and 120,000+ favorites on Roblox (Nov 2026)</p>
               <ul class="tags"><li>Luau</li><li>Gameplay Systems</li><li>Performance</li></ul>
+              <div class="links"><a class="link-btn" href="https://www.roblox.com/games/11380216916/Star-Glitcher-Revitalized" target="_blank" rel="noopener">Play on Roblox ↗</a></div>
             </div>
           </article>
         </div>

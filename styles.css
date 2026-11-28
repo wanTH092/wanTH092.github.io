@@ -135,6 +135,25 @@ p { margin: 0; }
 .points li { margin-bottom: 4px; }
 .project-body .tags { margin-top: auto; padding-top: 6px; }
 
+.shot-link { display: block; aspect-ratio: 16 / 9; }
+.featured .shot-link { aspect-ratio: 12 / 5; }
+.shot-link img { transition: transform .3s ease; }
+.shot-link:hover img { transform: scale(1.03); }
+
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.link-btn { display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 999px; font-size: .85rem; font-weight: 700; text-decoration: none; color: var(--navy); border: 1.5px solid var(--navy); }
+.link-btn:hover { background: var(--navy); color: #fff; }
+.link-btn.primary { background: var(--accent); border-color: var(--accent); color: var(--navy); }
+.link-btn.primary:hover { background: #f5b25e; }
+.featured .links { margin-top: 16px; }
+.stat { font-weight: 700; color: var(--accent-ink); font-size: .9rem; }
+
+.codecard { background: #161e33; color: #e6e9f2; padding: 20px 22px; min-height: 170px; display: flex; flex-direction: column; justify-content: center; }
+.codecard-title { font-family: "JetBrains Mono", monospace; font-size: .72rem; color: #9aa3bc; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 10px; }
+.codecard pre { margin: 0; overflow-x: auto; }
+.codecard code { font-family: "JetBrains Mono", "Leelawadee UI", "Tahoma", monospace; font-size: .8rem; line-height: 1.7; white-space: pre; }
+.codecard .c { color: var(--accent); }
+
 /* ---------- timeline ---------- */
 .timeline { list-style: none; margin: 0; padding: 0 0 0 26px; border-left: 2px solid var(--line); display: grid; gap: 28px; }
 .timeline li { position: relative; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
